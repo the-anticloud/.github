@@ -19,3 +19,5 @@ Evidence bundle: https://doi.org/10.5281/zenodo.24624072
 Hugging Face: https://huggingface.co/datasets/Anticloud/go-v-public-data-estate
 Kaggle: https://www.kaggle.com/datasets/loiskleinner/go-v-public-data-estate
 Internet Archive: https://archive.org/details/go-v-public-data-estate-2026-11
+
+Founder: [Lois-Kleinner Alpasan](https://go-v.org/lois-kleinner/) — Anticloud FZ LLE.
